@@ -3,7 +3,7 @@ To draw a UML class diagram to show and explain hospital management structure. A
 
 ![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
 
-After UML class diagram is create, to submit it a repository in Github was created.Later cloned it to the local machine using Github desktop. In the local Github folder, created a folder named "Lab1" into which two more folders were created named "Source" and "Documentation". Source is used to store any source code and Documentation to store graphs and diagrams.
+After UML class diagram, to submit it a repository in Github was created.Later cloned it to the local machine using Github desktop. In the local Github folder, created a folder named "Lab1" into which two more folders were created named "Source" and "Documentation". Source is used to store any source code and Documentation to store graphs and diagrams.
 
 # Using Zen Hub
 Created a board, 3 iterations, at least 5 tasks and the burndown graph using Zen hub plugin. Following are the 3 burndown graphs for the three increments.

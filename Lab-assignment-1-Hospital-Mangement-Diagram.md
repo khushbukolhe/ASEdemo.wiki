@@ -1,4 +1,4 @@
-Lab Assignment 1
+![](![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png))Lab Assignment 1
 <h2> Hospital Management </h2>
 <p> To draw a class diagram to show and explain hospital management structure. A  person  could  be  associated  with  different  Hospitals and  a  Hospital could employ multiple persons serving in different teams. Patient is a person with id and a patient’s diagnosis record with hospital admission date. Ward is a division of a hospital or a suite of rooms shared by patients who need a similar kind of care. In a hospital, there are a number of wards, each of which may be empty or have on it one or  more  patients.  Each  ward  has  a  unique  name.  The  doctors  in  the  hospital  are organized into teams (also called firms). Each team has a unique name or code (e.g. Orthopaedics  or  Pediatrics)  and  is  headed  by  a  consultant  doctor  or  an  attending physician.</p>
 </p>

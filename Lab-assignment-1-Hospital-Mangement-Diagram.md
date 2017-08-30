@@ -6,6 +6,8 @@ Lab Assignment 1
 <p>After UML class diagram is create, to submit it a repository in Github was created.Cloned it to the local machine using Github desktop. In the local Github folder, created a folder named "Lab1" into which two more folders were created named "Source" and "Documentation". Source is used to store any source code and documentations to store graphs and diagrams.</p>
 <h2>Using Zen Hub </h2>
 <p>Created a board, 3 iterations, at least 5 tasks and the burndown graph using Zen hub plugin. Following are the 3 burndown graphs for the three increments.</p>
+<h2>Increment1</h2>
+<p></p>
 <h2>Increment2</h2>
 <p></p>
 <h2>Increment3</h2>

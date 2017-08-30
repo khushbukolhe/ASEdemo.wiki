@@ -14,6 +14,7 @@ Created a board, 3 iterations, at least 5 tasks and the burndown graph using Zen
 # Increment2
 ![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
 
+![third wiki](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/Screen%20Shot%202017-08-26%20at%2011.13.05%20AM.png)
 
 
 

@@ -1,5 +1,5 @@
-###  Traffic Application 
-Designing wireframes, Creating webpages using front end technologies: HTML, CSS, Jquery and Google Web Map API Wireframes:
+#  Traffic Application 
+Designing wireframes, Creating webpages using front end technologies: HTML5, CSS3, AngularJS, AJAX, Bootstrap and Traffic API:
 
 ### Login Wireframe
 

@@ -1,17 +1,20 @@
 ###  Traffic Application 
 Designing wireframes, Creating webpages using front end technologies: HTML, CSS, Jquery and Google Web Map API Wireframes:
 
-#Login Wireframe
+# Login Wireframe
 
 ![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
+fdbfxb
 
-#Registration/Sign up Wireframe
+# Registration/Sign up Wireframe
 ![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
+fgnf cvbc
 
-#Homepage Wireframe
+# Homepage Wireframe
 ![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
+gn cvgfgn
 
-#Main Page Wireframe
+# Main Page Wireframe
 ![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
 
 The web application tells the traffic about a location selected and shows it in map
@@ -25,11 +28,11 @@ As the user logs in the ,users current location with its traffic condition is sh
 ![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
 
 
-#Home Page-Screenshot 2
+# Home Page-Screenshot 2
 Text box has autocomplete feature and on selection of a location, traffic information of that location is shown.  
 ![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
 
-#Home Page-Screenshot 3
+# Home Page-Screenshot 3
  On checking the checkbox if there are any incidents in that area it is shown. The incidents are shown in the danger sign. On clicking on any incident, the brief description of the incident is shown.
 ![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
 
@@ -39,24 +42,24 @@ Text box has autocomplete feature and on selection of a location, traffic inform
 ![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
 
 
-#Main Page:
+# Main Page:
 The users first page is the main page. On the top there are two buttons Login and Registration. On selection of any button user is navigated to home page .The rest of the page consists of media controls like mp4 video, youtube video, audio.
 ![third wiki](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/Screen%20Shot%202017-08-26%20at%2011.13.05%20AM.png)
 
 
-#JSLint pages
+# JSLint pages
 
 #Screenshot 1: HomeController.js
 ![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
 
-#Screenshot 2:LoginController.js
+# Screenshot 2:LoginController.js
 ![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
 
 
-#Screenshot 3:RegistrationController.js![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
+# Screenshot 3:RegistrationController.js![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
 
 
-#Screenshot 4:TrafficApp.js![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
+# Screenshot 4:TrafficApp.js![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
 
 
 
